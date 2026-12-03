@@ -1,0 +1,293 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:Arial,sans-serif;
+  
+    background-image:url("imagess/buddha.jpeg");
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-position:center;
+  margin:0;
+
+}
+
+.logo-title p{
+  font-style:italic;
+  font-size:17px;
+  padding-left:0;
+  letter-spacing: 1px;
+  margin:0;
+  flex-direction:column;
+}
+.navbar{
+  min-height:80px;
+  width:100%;
+  box-sizing:border-box;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 0px 30px;
+  border:1px solid lightgreen;
+  border-radius:0px;
+  margin:0;
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#fff;
+      
+  
+
+
+}
+
+
+.navbar .menu-btn{
+  background-color:green;
+  border:1px solid #c6CDBF;
+  color:White;
+
+  padding:12px 15px;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+  margin-left:1000px;
+
+}
+.menu-btn:hover{
+  background-color:yellowgreen;
+  color:black;
+}
+.menu-list{
+  display:none;
+  flex-direction:column;
+}
+menu-list.active{
+  display:flex;
+}
+.logo-title{
+  display:flex;
+  
+  align-items:center;
+  gap:12px;
+}
+.logo-title h4{
+  font-family:Georgia,serif;
+  font-size:38px;
+  color:#278747;
+  margin:0;
+  letter-spacing:2px;
+  
+
+}
+.logo-title img{
+  width:50px;
+
+  height:50px;
+  border-radius:50%;
+  object-fit:cover;
+  
+}
+
+   .navbar .logo {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+  }
+   .hero {
+  min-height: 100vh;
+  display: flex;
+
+  
+  
+  background-image: url("imagess/mddd.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  color:black;
+  margin-top:30px;
+padding-top:60px;
+}
+
+.hero-content span {
+  color:#F5EBDD;
+  
+  padding:30px 20px;
+  margin-left:13px;
+}
+.hero-content h1{
+  font-style:italic;
+  font-family:"Inter",sans-serif;
+  margin-top:30px;
+  margin-bottom:15px;
+  margin-left:14px;
+  font-size:80px;
+  color:green;
+}
+.hero-content p{
+  font-style:normal;
+  font-size:20px;
+  margin-bottom:40px;
+  margin-left:16px;
+  color:white;
+  text-shadow:0 2px 8px rgba(0,0,0,0,0.5);
+}
+.hero-content h4{
+  font-size:20px;
+  font-weight: 400;
+  margin-bottom:20px;
+  margin-left:15px;
+  color:white;
+}
+.register-button{
+  margin-left:20px;
+  padding:15px 20px;
+  border-radius:115px;
+  border:1px solid white;
+  background-color:transparent;
+  color:white;
+  font-size:16px;
+  margin-right:50px;
+  transition:0.3s;
+
+}
+.register-button:hover{
+background-color:green;
+}
+.schedule{
+  border-radius:115px;
+  border:1px solid white;
+  background-color:transparent;
+  color:white;
+  padding:15px 20px;
+  font-size:16px;
+  transition:0.3s;
+
+}
+.schedule:hover{
+  background-color:orangered;
+}
+.hero-content span{
+  border:1px solid white;
+  padding:15px 30px;
+  margin-left:20px;
+  border-radius:16px;
+  font-size:20px;
+  color:black;
+  background-color:transparent;
+  background-color:white;
+  font-family:'caveat';
+  
+
+
+}
+html{
+  scroll-behavior:smooth;
+
+
+}
+section{
+  scroll-margin-top:90px;
+}
+
+
+
+.about-section{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background-color:rgb(79,35,1);
+  
+
+  gap:40px;
+  color:white;
+  width:100%;
+  height:100vh;
+
+}
+.about-label h3{
+  font-size:30px;
+  font-weight:400;
+  margin-left:30px;
+  font-style:italic;
+
+  
+}
+.about-text {
+  width:35%;
+
+}
+.about-text p{
+  font-size:14px;line-height:1.8;
+  color:white;
+  font-style:italic;
+  line-height:1.8;
+  
+
+}
+.about-image{
+  overflow:hidden;
+  aspect-ratio:4/5;
+}
+.image img{
+  width:400px;
+  height:100%;
+object-fit:cover;
+object-position:center;
+}
+.sectioncoach{
+  width:100%;
+  min-height:100vh;
+  background-color:bisque;
+  display:flex;
+  align-items:right;
+  justify-content:space-between;
+  flex-direction:column;
+
+}
+.coach-image{
+  margin-top:60px;
+margin-bottom:30px;
+
+}
+.coach-image img{
+  height:100%;
+  width:300px;
+  border-radius:30%;
+  
+}
+.heading h2{
+  margin-top:90px;
+  margin-left:20px;
+  font-size:40px;
+  font-style:italic;
+  font-family:'Times New Roman', Times, serif;
+  margin-left:19px;
+}
+.intro h3{
+  font-size:30px;
+    font-style:italic;
+  font-family:'Times New Roman', Times, serif;
+  margin-bottom:5px;
+  margin-left:19px;
+}
+.intro h4{
+  font-size:20px;
+  font-family:"Inter",sans-serif;
+  margin-bottom:30px;
+  margin-left:19px;
+}
+.intro p{
+  margin-bottom:100px;
+  display:flex;
+  align-items:flex-start;
+  width:30%;
+  margin-left:19px;
+
+}
