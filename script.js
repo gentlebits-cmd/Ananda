@@ -4,6 +4,8 @@ const prevBtn=document.getElementById("prev");
 const menuBtn=document.getElementById("menu-btn");
 const scheduleBtn=document.querySelector(".schedule");
 const section=document.getElementById('schedule');
+const registerBtn=document.querySelector(".register-button");
+const reg=document.getElementById("register");
 
 
 const menuList=document.getElementById("menu-list");
@@ -12,6 +14,11 @@ menuBtn.addEventListener("click",function(){
 });
 scheduleBtn.addEventListener("click",function(){
 section.scrollIntoView({
+  behavior:"smooth"
+});
+});
+registerBtn.addEventListener("click",function(){
+reg.scrollIntoView({
   behavior:"smooth"
 });
 });
