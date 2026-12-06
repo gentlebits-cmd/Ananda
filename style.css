@@ -116,8 +116,8 @@ padding-top:60px;
 }
 
 .hero-content span {
-  color:#F5EBDD;
-  
+  color:black;
+  background-color:bisque;
   padding:30px 20px;
   margin-left:13px;
 }
@@ -301,6 +301,7 @@ margin-bottom:30px;
   justify-content:space-between;
   align-items:center;
   flex-direction:column;
+  
 
 }
 .headingg h3{
@@ -318,12 +319,16 @@ margin-bottom:30px;
   margin-top:20px;
   color:white;
   font-size:16px;
+  margin-bottom:50px;
 }
 .slider{
   max-width:400px;
   margin-top:20px;
   padding:16px;
   box-shadow:0 10px 30px rgba(223, 218, 218, 0.15);
+  margin-bottom:100px;
+  border-radius:15px;
+  position:relative;
 
 }
 
@@ -350,17 +355,11 @@ font-size:20px;
   margin:6px;
   color:white;
 }
-.sliderbutton button{
-  margin:16px 20px;
-  padding:10px 16px;
-  font-size:22px;
-  border:0;
-  border-radius:50%;
-  cursor:pointer;
-  z-index:5;
-}
+
 .slides{
   display:grid;
+  position:relative;
+
 }
 .slide{
   grid-area:1/1;
@@ -374,9 +373,143 @@ transition:opacity 0.6s ease;
   opacity:1;
   visibility:visible;
 }
-sliderbutton prev
+.slides button{
+  position:absolute;
+  top:150px;
+  transform:translateY(-50%);
+  width:42px;
+  height:42px;
+  border:0;
+  border-radius:50%;
+  background-color:white;
+  color:black;
+  font-size:30px;
+  cursor:pointer;
+  z-index:5;
+}
+#prev{
+  left:10px;
+}
+#next{
+  right:10px;
+}
+.heading1 {
+  display:flex;
+  flex-direction:row;
+}
+#whychoose{
+  width:100%;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  flex-direction:column;
+  justify-content: space-between;
+  background-color:bisque;
+  background-image:url(imagess/md.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size:cover;
+
+}
+.choose h1{
+  font-family:'Times New Roman', Times, serif;
+  font-style:italic;
+  font-size:40px;
+  margin:150px 200px;
+  color:white;
+  padding:30px 40px;
+  border:none;
+  border-radius:30px;
+  background-color:green;
+
+}
+
+.heading1{
+  margin-bottom:20px;
+  
+  padding:20px 30px;
+  border-radius:15px;
+  color:black;
+  border:none;
+  background-color:bisque;
+  transition:all 0.3s ease;
+  cursor:pointer;
+
+}
+.heading1:hover {
+  transform: translateY(-5px) scale(1.02);
+  background-color:rgb(79,35,1);
+  color:white;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+.heading1 span{
+  font-size:20px;
+  margin-right:18px;
+
+}
+.lists{
+  margin-bottom:400px;
+}
+#schedule{
+  width:100%;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 40px;
+  
+  background-image:url(imagess/s.jpg);
+  background-size:cover;
+  background-attachment: fixed;
+  background-position: center;
+
+}
+.caption {
+  font-size:20px;
+  margin-top:100px;
+  padding:20px 30px;
+  background-color:green;
+  color:white;
+  border-radius:25px;
+}
+.caption h1{
+  margin-bottom:20px;
+}
 
 
+.schedule-card{
+  background-color:bisque;
+  
+  border-radius:25px;
+  overflow:hidden;
+  padding:30px 50px;
+  gap:20px;
+  background-color: bisque;
+  margin-bottom:80px;
+  margin-top:90px;
 
+}
+.schedule-row strong{
+  font-size:18px;
 
-    
+}
+.schedule-row{
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  align-items:center;
+  padding:25px 35px;
+  border-bottom:1px solid black;
+  color:black;
+}
+.schedule-row:last-child{
+  border-bottom:none;
+}
+
+.schedule-row span{
+  font-size:18px;
+  line-height:1.6;
+
+}
+

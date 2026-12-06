@@ -17,5 +17,4 @@ prevBtn.addEventListener("click", ()=>{
 });
 setInterval(()=>{
   showSlide(index+1);
-
-},7000);
+}, 6000);
