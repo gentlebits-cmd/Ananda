@@ -1,6 +1,22 @@
 const slides=document.querySelectorAll(".slide");
 const nextBtn=document.getElementById("next");
 const prevBtn=document.getElementById("prev");
+const menuBtn=document.getElementById("menu-btn");
+const scheduleBtn=document.querySelector(".schedule");
+const section=document.getElementById('schedule');
+
+
+const menuList=document.getElementById("menu-list");
+menuBtn.addEventListener("click",function(){
+  menuList.classList.toggle("show");
+});
+scheduleBtn.addEventListener("click",function(){
+section.scrollIntoView({
+  behavior:"smooth"
+});
+});
+
+
 let index=0;
 function showSlide(n){
   index=(n+slides.length) %  slides.length;

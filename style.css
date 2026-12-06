@@ -37,14 +37,14 @@ body{
   top:0;
   z-index:100;
   background:#fff;
-      
+
   
 
 
 }
 
 
-.navbar .menu-btn{
+ #menu-btn{
   background-color:green;
   border:1px solid #c6CDBF;
   color:White;
@@ -55,18 +55,40 @@ body{
   cursor:pointer;
   transition:0.3s;
   margin-left:1000px;
+  
+
 
 }
-.menu-btn:hover{
+#menu-btn:hover{
   background-color:yellowgreen;
   color:black;
 }
 .menu-list{
   display:none;
+  
   flex-direction:column;
+  
+  position:absolute;
+  background-color:transparent;
+  min-width:160px;
+  top:100%;
+  right:0;
+  min-width:190px;
+
+  padding:30px 40px;
+  border:1px solid bisque;
+  
+  border-radius: 10px;
+  box-shadow:0px 8px 25px bisque;
 }
-menu-list.active{
+.menu-list.show{
   display:flex;
+}
+.menu-list a{
+  margin:30px;
+  color:white;
+  font-size:20px;
+  
 }
 .logo-title{
   display:flex;
@@ -198,7 +220,7 @@ section{
 
 
 
-.about-section{
+#about-section{
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -242,7 +264,7 @@ section{
 object-fit:cover;
 object-position:center;
 }
-.sectioncoach{
+#sectioncoach{
   width:100%;
   min-height:100vh;
   background-color:bisque;
@@ -322,7 +344,8 @@ margin-bottom:30px;
   margin-bottom:50px;
 }
 .slider{
-  max-width:400px;
+  max-width:100%;
+  
   margin-top:20px;
   padding:16px;
   box-shadow:0 10px 30px rgba(223, 218, 218, 0.15);
