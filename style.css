@@ -140,17 +140,19 @@ padding-top:60px;
 .hero-content span {
   color:black;
   background-color:bisque;
-  padding:30px 20px;
-  margin-left:13px;
+  padding:30px 40px;
+
 }
 .hero-content h1{
   font-style:italic;
   font-family:"Inter",sans-serif;
   margin-top:30px;
   margin-bottom:15px;
-  margin-left:14px;
+  margin-left:19px;
   font-size:80px;
+  text-shadow:0 16px 40px bisque;
   color:green;
+  
 }
 .hero-content p{
   font-style:normal;
@@ -209,6 +211,26 @@ background-color:green;
 
 
 }
+.hero-content h1 {
+  
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  font-size: 100px;
+  line-height: 1;
+  letter-spacing: -0.03em;  
+  text-align: center;
+  color: green;        
+}
+
+.hero-content  h1 span{
+  font-size:100px;
+  font-family:"Elegant", italic;
+  background-color: transparent;
+  letter-spacing:1px;
+  border:none;
+  color:bisque;
+}
+
 html{
   scroll-behavior:smooth;
 
@@ -431,7 +453,7 @@ transition:opacity 0.6s ease;
   background-image:url(imagess/md.jpg);
   background-repeat: no-repeat;
   background-position: center;
-  background-attachment: fixed;
+  background-attachment:scroll;
   background-size:cover;
 
 }
@@ -483,9 +505,9 @@ transition:opacity 0.6s ease;
   align-items:center;
   padding:30px 40px;
   
-  background-image:url(imagess/s.jpg);
+  background-image:url(imagess/sunset.jpeg);
   background-size:cover;
-  background-attachment: fixed;
+  background-attachment: scroll;
   background-position: center;
 
 }
@@ -533,21 +555,83 @@ transition:opacity 0.6s ease;
 .schedule-row span{
   font-size:18px;
   line-height:1.6;
+}
+#testimony {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;   
+  gap: 30px;
+  
+}
+.testimonials-bg{
+  background-color:bisque;
+}
+
+.testimonials h1 {
+  text-align:center;
+  width:100%;
+  align-self:center;
+  font-size:40px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 
 }
+
+.card {
+  position: relative;       
+  width: 75%;
+  max-width: 520px;
+  padding: 22px 28px;
+  border-radius: 18px;
+  background: #7a2016;
+  color: #fff;
+}
+
+
+.card:nth-of-type(odd) 
+ { align-self: flex-start; }
+
+
+.card:nth-of-type(even) 
+{ align-self: flex-end; }
+
+.card h3 { font-size: 16px; margin-bottom: 6px; font-family:'Times New Roman', Times, serif }
+.card .stars { color: #f5c842; margin-bottom: 8px; }
+.card p { line-height: 1.5; font-size: 16px; font-style:italic; }
+
+
+.card img {
+  position: absolute;
+  top: 50%;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #efe9cf;
+  transform: translateY(-50%);
+}
+.card:nth-of-type(odd) 
+ img { left: -32px; }
+.card:nth-of-type(even)
+ img { right: -32px; }
+
+
+@media (max-width: 600px) {
+  .testimonials { padding: 30px 40px; }
+  .card { width: 100%; max-width: none; }
+}
+
 
 #register{
   width:100%;
   min-height:100vh;
   display:flex;
   flex-direction:column;
-  background-image:url("imagess/r.jpg");
-  background-repeat:no repeat;
-  background-position: center;
-  background-attachment: fixed;
-  background-size:cover;
-  align-items:flex-start;
-  
+background-image:url("imagess/space.jpg");
+background-repeat:no-repeat;
+background-position:center;
+background-size: cover;
 
 }
 .registration-heading h1{
@@ -556,6 +640,8 @@ transition:opacity 0.6s ease;
   font-style:italic;
   margin-bottom:40px;
   margin-left:20px;
+  color:white;
+  font-size:40px;
 
 }
 .registration-heading p{
@@ -563,14 +649,17 @@ transition:opacity 0.6s ease;
   font-size:20px;
   margin-bottom:30px;
   margin-left:20px;
+  color:white;
 }
 .form-card{
-  padding:40px 50px;
+  padding:20px 30px;
 border:1px solid black;
 border-radius:30px;
-background-color:rgb(79,35,1);
-color:white;
+background-color:bisque;
+color:black;
 margin-bottom:200px;
+box-sizing:border-box;
+width:50%;
 }
 .form-group{
   margin:40px;
@@ -610,4 +699,82 @@ margin-bottom:200px;
   font-size:20px;
   font-weight: 60px;
 
+}
+.footer{
+
+  background-color:rgb(79,35,1);
+color:black;
+padding:50px 24px 20px;
+
+
+
+}
+.footer-inner{
+  max-width:1000px;
+  margin:0 auto;
+  display:flex;
+  flex-wrap:wrap;justify-content:space-between;
+  gap:36px;
+  color:white;
+
+}
+.footer .brand{
+   font-family:Georgia,serif;
+  font-size:38px;
+  color:#278747;
+  margin:0;
+  letter-spacing:2px;
+  
+
+}
+.footer .tagline{
+    font-style:italic;
+  font-size:17px;
+  padding-left:0;
+  letter-spacing: 1px;
+  margin:0;
+  flex-direction:column;
+
+}
+.footer h3{
+  font-size:20px;
+  margin-bottom:15px;
+  
+}
+.footer p, .footer li{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:16px;
+
+}
+.footer a{
+  color:white;
+  text-decoration:none;
+}
+.footer a:hover{
+  color:bisque;
+}
+.social{
+  flex:0 0 100%;
+  display:flex;
+  gap:12px;
+  margin-top:16px;
+  flex-wrap:wrap;
+  flex-direction: row;
+  justify-content:center;
+  align-items: center;
+
+}
+.social a{
+  padding:8px  18px;
+  border:1px solid ;
+  border-radius:16px;
+}
+.footer-bottom{
+  
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  font-size:16px;
+  margin-top:30px;
 }
