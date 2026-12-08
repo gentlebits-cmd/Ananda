@@ -11,6 +11,7 @@ body{
   background-size:cover;
   background-position:center;
   margin:0;
+  
 
 }
 
@@ -54,7 +55,7 @@ body{
   font-size:16px;
   cursor:pointer;
   transition:0.3s;
-  margin-left:1000px;
+  margin-left:1090px;
   
 
 
@@ -123,9 +124,11 @@ body{
    .hero {
   min-height: 100vh;
   display: flex;
-
-  
-  
+  padding:60px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:flex-start;
   background-image: url("imagess/mddd.jpg");
   background-size: cover;
   background-position: center;
@@ -219,17 +222,24 @@ background-color:green;
   font-size: 100px;
   line-height: 1;
   letter-spacing: -0.03em;  
-  text-align: center;
-  color: green;        
+  text-align: left;
+  color: green;    
+  
+    
 }
 
 .hero-content  h1 span{
   font-size:100px;
+  display:block;
   font-family:"Elegant", italic;
   background-color: transparent;
   letter-spacing:1px;
+  line-height:1;
   border:none;
   color:bisque;
+  margin-left:0;
+  padding:0;
+  text-align:left;
 }
 
 html{
@@ -248,12 +258,12 @@ section{
   align-items:center;
   justify-content:space-between;
   background-color:rgb(79,35,1);
-  
+  padding:60px;
 
   gap:40px;
   color:white;
   width:100%;
-  height:100vh;
+  min-height:100vh;
 
 }
 .about-label h3{
@@ -295,6 +305,7 @@ object-position:center;
   align-items:right;
   justify-content:space-between;
   flex-direction:column;
+  padding:60px;
 
 }
 .coach-image{
@@ -346,6 +357,7 @@ margin-bottom:30px;
   justify-content:space-between;
   align-items:center;
   flex-direction:column;
+  padding:60px;
   
 
 }
@@ -439,25 +451,29 @@ transition:opacity 0.6s ease;
   flex-direction:row;
 }
 #whychoose{
-  width:100%;
-  min-height:100vh;
+  height:auto;
+  min-height:0;
   display:flex;
+  padding:60px;
   align-items:center;
   flex-direction:column;
-  justify-content: space-between;
-  background-color:bisque;
+  justify-content:center;
+  gap:20px;
   background-image:url(imagess/md.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-attachment:scroll;
   background-size:cover;
+  
+  
 
 }
 .choose h1{
   font-family:'Times New Roman', Times, serif;
   font-style:italic;
   font-size:40px;
-  margin:150px 200px;
+  margin-top:40px;
+  margin-bottom:40px;
   color:white;
   padding:30px 40px;
   border:none;
@@ -489,9 +505,9 @@ transition:opacity 0.6s ease;
   margin-right:18px;
 
 }
-.lists{
-  margin-bottom:400px;
-}
+
+  
+
 #schedule{
   width:100%;
   min-height:100vh;
@@ -499,7 +515,7 @@ transition:opacity 0.6s ease;
   flex-direction:column;
   justify-content:space-between;
   align-items:center;
-  padding:30px 40px;
+  padding:60px;
   
   background-image:url(imagess/sunset.jpeg);
   background-size:cover;
@@ -514,9 +530,6 @@ transition:opacity 0.6s ease;
   background-color:green;
   color:white;
   border-radius:25px;
-}
-.caption h1{
-  margin-bottom:20px;
 }
 
 
@@ -555,7 +568,7 @@ transition:opacity 0.6s ease;
 #testimony {
   max-width: 900px;
   margin: 0 auto;
-  padding: 40px 50px;
+  padding:100px 120px;
   display: flex;
   flex-direction: column;   
   gap: 30px;
@@ -624,6 +637,7 @@ transition:opacity 0.6s ease;
   width:100%;
   min-height:100vh;
   display:flex;
+  padding:60px;
   flex-direction:column;
 background-image:url("imagess/space.jpg");
 background-repeat:no-repeat;
@@ -707,6 +721,9 @@ padding:50px 24px 20px;
 
 
 }
+
+
+
 .footer-inner{
   max-width:1000px;
   margin:0 auto;
