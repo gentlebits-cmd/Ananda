@@ -33,6 +33,7 @@
   <a href="#about-section">About</a>
   <a href="#sectioncoach">Coach</a>
   <a href="#mclass">Meditation-classes</a>
+  <a href="#whychoose">Why Choose Us</a>
   <a href="#schedule">Schedule</a>
     <a href="#testimony">Testimony</a>
   <a href="#register">Register</a>
@@ -262,16 +263,18 @@
       <label for="fullname">Full name</label>
       <input type="text" id="fullname" name="fullname" >
       </div>
+      <span class="error" id="nameError"></span>
         <div class="form-group">
       <label for="phone">Phone no</label>
       <input type="tel" id="phone" name="phone" placeholder="9xxxxxxxxx">
       </div>
 
-      
+         <span class="error" id="phoneError"></span>
         <div class="form-group">
       <label for="email">email</label>
       <input type="email" id="email" name="email" >
       </div>
+         <span class="error" id="emailError"></span>
         <div class="form-group">
       <label for="class">Which class?</label>
 
@@ -282,9 +285,12 @@
 <option value="Guided">Guided Meditation</option>
 <option value="spiritual">Spiritual Meditation</option>
       </select>
-      </div>
+        </div>
+         <span class="error" id="classError"></span>
+      
       
 <button type="submit" class="register-btn">Register</button>
+<p class=success id="successMsg"></p>
     
 
 
