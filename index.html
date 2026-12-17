@@ -13,7 +13,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
   <link rel="stylesheet" href="style.css">
 
 </head>
@@ -52,12 +52,16 @@
       <h1>Come home to <br><span>yourself</span></h1>
       <p>Discover the beauty of stillness...</p>
       <h4>Find us near Sunpakuwa School, Mangalbare, Morang, Nepal</h4>
+      <div class="buttons">
+
+      
       <button class="register-button">Register now</button>
       <button class="schedule">See Schedule</button>
     </div>
+    </div>
   </section>
   <section id="about-section">
-
+<div class="about">
     <div class="about-label">
       <h3>About</h3>
     </div>
@@ -75,7 +79,7 @@
       <img src="imagess/image.png" alt="meditation">
     </div>
 
-
+</div>
 
 
 
@@ -185,10 +189,10 @@
         <h3> clean washroom available</h3>
       </div>
 
-</div>
 
 
-    
+
+    </div>
   </section>
 
   </section>
@@ -228,33 +232,35 @@
   </section>
 
 
-  <div class="testimonials-bg">
-    <section id="testimony">
-      <div class="testimonials">
-        <h1>What Our Students Say About Us</h1>
-      </div>
+  
+    <section id="testimony"  class= "testimony">
+    <h2 class="testimonial_title">♡What  our Students Say About Us♡</h2>
 
 
 
-      <div class="card">
-        <img src="imagess/mdd.jpg" alt="Sumnima Khadka">
+      <div class="container">
+       
+    <div class="card active">
+
+        <img src="imagess/happy.jpg" alt="Sumnima Khadka">
         <h3>Sumnima Khadka</h3>
         <div class="stars">★★★★★</div>
         <p>"Joining Ananda Meditation has been a beautiful experience. I've learned to slow down, become more mindful
           and find peace even during stressful days."</p>
+        
       </div>
 
       <div class="card">
-        <img src="imagess/md.jpg" alt="Puyush Thapa">
-        <h3>Puyush Thapa</h3>
+        <img src="imagess/profile2.jpg" alt="Priya Thapa">
+        <h3>Priya  Thapa</h3>
         <div class="stars">★★★★★</div>
         <p>"I used to struggle with overthinking and finding time for myself. These sessions have helped me develop a
           calmer mind and a more positive outlook on life."</p>
       </div>
 
       <div class="card">
-        <img src="imagess/sunset.jpeg" alt="Student name">
-        <h3>Priya Sharma</h3>
+        <img src="imagess/profile3.jpg" alt="piyush Sharma">
+        <h3>Piyush Sharma</h3>
         <div class="stars">★★★★★</div>
         <p>"Joining Ananda has been one of the best decisions I've made for myself. Meditation has helped me manage
           stress, improve my focus, and find peace even during difficult days. I feel calmer, happier, and more
@@ -262,15 +268,17 @@
       </div>
 
       <div class="card">
-        <img src="imagess/breathing.jpg" alt="Student name">
-        <h3>Swastika Khadka</h3>
+        <img src="imagess/profile4.jpg" alt="Swastik Khadka">
+        <h3>Swastik Khadka</h3>
         <div class="stars">★★★★★</div>
         <p>"Before joining Ananda, I always felt overwhelmed by my thoughts and daily responsibilities. These sessions
           have taught me to slow down, stay present, and appreciate the little things in life. It's truly been a
           beautiful journey of self-discovery."</p>
       </div>
+      
+      </div>
     </section>
-  </div>
+  
 
   <section id="register">
 
@@ -309,7 +317,7 @@
           </select>
         </div>
         <span class="error" id="classError"></span>
-
+<div>
 
         <button type="submit" class="register-btn">Register</button>
         <p class=success id="successMsg"></p>
@@ -319,16 +327,16 @@
 
     </div>
     </form>
-
+  </div>
 
   </section>
 
 
 
-  <footer class="footer">
-    <div class="footer-inner">
+  <footer class="site-footer">
+    <div class="footer-content">
 
-      <div class="footer-col">
+      <div class="footer-brand">
         <div class="imgg">
           <img src="imagess/logo.jpeg" alt="logo">
           <div>
@@ -338,43 +346,31 @@
         </div>
       </div>
 
-      <div class="footer-col">
+      <div class="footer-links">
         <h3>Quick links</h3>
-        <ul>
-
-          <li><a href="#schedule">Class schedule</a></li>
-          <li><a href="#testimony">Testimonials</a></li>
-          <li><a href="#register">Register</a></li>
-        </ul>
+        <div class="links">
+         <a href="#schedule">Class schedule</a>
+          <a href="#testimony">Testimonials</a>
+          <a href="#register">Register</a>
+        </div>
       </div>
 
-      <div class="footer-col">
+      <div class="location">
         <h3>Find us</h3>
         <p>Near Sunpakuwa School,<br>Mangalbare, Morang, Nepal</p>
         <p>Sunday to Friday · 5AM</p>
       </div>
       <div class="social">
-       <a href="https://www.facebook.com/ananda" target="_blank" rel="noopener noreferrer">
-  <i class="fa-brands fa-facebook-f"></i>
-</a>
-
-<a href="https://www.instagram.com/ananda" target="_blank" rel="noopener noreferrer">
-  <i class="fa-brands fa-instagram"></i> 
-</a>
-
-<a href="https://www.youtube.com/@ananada" target="_blank" rel="noopener noreferrer">
-  <i class="fa-brands fa-youtube"></i> 
-</a>
-
-<a href="https://wa.me/97798XXXXXXXX" target="_blank" rel="noopener noreferrer">
-  <i class="fa-brands fa-whatsapp"></i> 
-</a>
+        <a href="https://facebook.com/Sarita Khatiwada" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://instagram.com/saritaaa_khatiwadaaa" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://youtube.com/SaritaKhatiwada" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://wa.me/9779767653798" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
 
 
-    </div>
-
-    <div class="footer-bottom">
-      © 2027 Ananda Meditation. All rights reserved.
+    
+      <p>© 2027 Ananda Meditation. All rights reserved.</p>
+    
     </div>
   </footer>
 
